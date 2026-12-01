@@ -37,7 +37,7 @@ Only ICICI Bank beat the index, and it did so with less risk than the other stoc
 | `data/clean_stock_data.csv` | Cleaned data with returns, moving averages and volatility (7,415 rows) |
 | `EDA.ipynb` | Data collection, cleaning and 9 EDA charts with findings |
 | `dashboard.pbix` | Power BI dashboard: Performance and Risk & Trading pages |
-| `report.pdf` | Full project report (`report.docx` is the editable Word version) |
+| `report.pdf` | Full project report  |
 
 ## Tools
 Python (yfinance, pandas, NumPy, Matplotlib, Seaborn), Jupyter Notebook, Power BI Desktop (Power Query, DAX), Git & GitHub.
